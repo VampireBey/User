@@ -1,6 +1,4 @@
-import random
-
-ramo = {
+Selam = {
     "slm": (
         "**Sen nerdesin ya** 😂",
         "**Selmmm**",
@@ -32,7 +30,7 @@ ramo = {
         "**İman varsa imkan vardır!** ✊",
     ),
     "sahip": (
-        "@ramowlf **Sana sesleniyorlarr**",
+        "@Kiyici **Sana sesleniyorlarr**",
         "**Adamdır** 🌹",
         "**Adamımmmm**",
         "**Sahibime mi sesleniyorsun?**",
@@ -47,12 +45,11 @@ ramo = {
         "**İyi olmaya çalışıyorum sen** 😂",
         "**Süper senden hayatım**",
     ),
-    "ramo": (
-        "**o bir bot geliştiricisi @ramowlf**",
-        "**Ülkücü sahibim gel @ramowlf**",
-        "**🩵 Geliştirici** @ramowlf",
-        "**Sahibim @ramowlf 🇹🇷**",
-        "**ramazan Öztürk sahibim @ramowlf**",	
+    "Ayaz": (
+        "**o bir bot geliştiricisi @Kiyici**",
+        "**🩵 Geliştirici** @Kiyici",
+        "**Sahibim @Kiyici 🇹🇷**",
+        "**@Kiyici adamın dibidir.**",	
     ),
     "nasılsın": (
         "**İyi sen nasılsın?**",
@@ -133,7 +130,6 @@ ramo = {
         "**Kiminle?** 🤨",
         "**Tek başıma** 🥴",
         "**Evde takılıyorum** 😁",
-        "**MAD1BOY ile beni güncelliyoruz** 🤓",
     ),
     "hayır": (
         "**Neye hayır?** 👀",
@@ -843,3 +839,4 @@ ramo = {
         "**Nerdesin sen ya gözümüz yollarda kaldı**",
     ),
 }
+
